@@ -1,0 +1,208 @@
+canonical_identifier: bkk:krp/KR6d0141/X/v1
+canonical_location: https://kanripo.org/bkk/KR6d0141/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 摩訶止觀義例隨釋
+  identifiers:
+    krp: KR6d0141
+    cbeta: X56n0923
+    cbeta_old_id: X56n0923
+    authorityid: CA0002289
+    json_key: X0923
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X56/X56n0923.xml
+    old_id: X56n0923
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6d0141_000-X.yaml, hash: 'sha256:601c7dbeb2b0a9a9624aac94432ee6fb1f1fa4f0c23566000761a8f4015c5dfd'}
+  - {seq: 1, filename: KR6d0141_001-X.yaml, hash: 'sha256:108b147d381a29bcdd04591fbd0f8793262965505075fc86db1148479bad22a7'}
+  - {seq: 2, filename: KR6d0141_002-X.yaml, hash: 'sha256:ef86aeb89a1135d4605430aab45a6ab6508e0bd0bc6c4c88269e118707671796'}
+  - {seq: 3, filename: KR6d0141_003-X.yaml, hash: 'sha256:3d91809fc1b80bb89e4d4033b71f2bbeaec750756b221410e95ebfe45421700d'}
+  - {seq: 4, filename: KR6d0141_004-X.yaml, hash: 'sha256:82d56ebd38b15b0fee92efbb29263f9d85ce4a26723b389051c410dc3a2987de'}
+  - {seq: 5, filename: KR6d0141_005-X.yaml, hash: 'sha256:5f53907c5c2ab182577a790de62d78ab98302c2c35fba090e8d8eef73c48232c'}
+  - {seq: 6, filename: KR6d0141_006-X.yaml, hash: 'sha256:bd2345106f61ecb67b158cb2ac9682f06af37d6664528ecf0b5fded387f5311e'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6d0141_000-X.markers.yaml, hash: 'sha256:7aae1d17d059df8f97409aa4f05d773e0cef1dd96bedab4c348727a8e89a2866'}
+  - {seq: 1, role: markers, filename: assets/KR6d0141_001-X.markers.yaml, hash: 'sha256:04a13efbbd30fb90666ea1eee956c048ca604b00cd50243b487a07ddf6a8bbb4'}
+  - {seq: 2, role: markers, filename: assets/KR6d0141_002-X.markers.yaml, hash: 'sha256:dc3d164b4301c098f02fa48e85ff0f9756358875c93b0903342d702cb11af276'}
+  - {seq: 3, role: markers, filename: assets/KR6d0141_003-X.markers.yaml, hash: 'sha256:c65d3727fdcce8158889d02dd28303408f623eb2945de496459f1cc63a8f0ed6'}
+  - {seq: 4, role: markers, filename: assets/KR6d0141_004-X.markers.yaml, hash: 'sha256:630d05a7302840019be73a4e78211d3cb578545c43b4d09d189359346908d797'}
+  - {seq: 5, role: markers, filename: assets/KR6d0141_005-X.markers.yaml, hash: 'sha256:74d04ae0854535775697de8852e13e759bab49a88e82597000fdbe7f3cce59c8'}
+  - {seq: 6, role: markers, filename: assets/KR6d0141_006-X.markers.yaml, hash: 'sha256:117fdb0c58e7eb41c1612acff93c50f2821c37ad00b48ac70923a1fd37ed2ba3'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6d0141_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 923-A 重刻止觀義例隨釋序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0141_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 18048
+  label: 止觀義例隨釋并序
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0141_X_001-mulu-1
+    span:
+    - body
+    - 7
+    - 7
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0141_X_001-mulu-2
+    span:
+    - body
+    - 432
+    - 432
+  label: 隨釋
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0141_X_001-mulu-3
+    span:
+    - body
+    - 1105
+    - 1105
+  label: 第一所傳部別例者
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0141_X_001-mulu-4
+    span:
+    - body
+    - 3005
+    - 3005
+  label: 第二所依正教例者
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0141_X_001-mulu-5
+    span:
+    - body
+    - 5548
+    - 5548
+  label: 第三文義消釋例者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0141_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 20359
+  label: 止觀義例隨釋卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0141_X_002-mulu-1
+    span:
+    - body
+    - 15443
+    - 15443
+  label: 第四大章總別例者
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0141_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 20485
+  label: 止觀義例隨釋卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0141_X_004-juan-start
+    span:
+    - body
+    - 0
+    - 16918
+  label: 止觀義例隨釋卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0141_X_004-mulu-1
+    span:
+    - body
+    - 7
+    - 7
+  label: 第五心境釋疑例者略為二十番
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6d0141_X_005-juan-start
+    span:
+    - body
+    - 0
+    - 16627
+  label: 止觀義例隨釋卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6d0141_X_005-mulu-1
+    span:
+    - body
+    - 3680
+    - 3680
+  label: 第六行解相資例者
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6d0141_X_005-mulu-2
+    span:
+    - body
+    - 8711
+    - 8711
+  label: 第七喻疑顯正例者
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6d0141_X_006-juan-start
+    span:
+    - body
+    - 0
+    - 16218
+  label: 止觀義例隨釋卷第六
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6d0141_X_006-mulu-1
+    span:
+    - body
+    - 15939
+    - 15939
+  label: No. 923-B
+  type: mulu
+  level: 1
+hash: sha256:284da6e0d34917a03761d032914f37053d86fa2adc8ac59a2b92e596060ac5b3
