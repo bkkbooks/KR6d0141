@@ -19,7 +19,7 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6d0141_000-X.yaml, hash: 'sha256:601c7dbeb2b0a9a9624aac94432ee6fb1f1fa4f0c23566000761a8f4015c5dfd'}
+  - {seq: 0, filename: KR6d0141_000-X.yaml, hash: 'sha256:8f65d8d157b78416c5c9c1a370b74d1c57fe5ade5c28fa47a8367efd0f5e8df3'}
   - {seq: 1, filename: KR6d0141_001-X.yaml, hash: 'sha256:108b147d381a29bcdd04591fbd0f8793262965505075fc86db1148479bad22a7'}
   - {seq: 2, filename: KR6d0141_002-X.yaml, hash: 'sha256:ef86aeb89a1135d4605430aab45a6ab6508e0bd0bc6c4c88269e118707671796'}
   - {seq: 3, filename: KR6d0141_003-X.yaml, hash: 'sha256:3d91809fc1b80bb89e4d4033b71f2bbeaec750756b221410e95ebfe45421700d'}
@@ -27,7 +27,7 @@ assets:
   - {seq: 5, filename: KR6d0141_005-X.yaml, hash: 'sha256:5f53907c5c2ab182577a790de62d78ab98302c2c35fba090e8d8eef73c48232c'}
   - {seq: 6, filename: KR6d0141_006-X.yaml, hash: 'sha256:bd2345106f61ecb67b158cb2ac9682f06af37d6664528ecf0b5fded387f5311e'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6d0141_000-X.markers.yaml, hash: 'sha256:7aae1d17d059df8f97409aa4f05d773e0cef1dd96bedab4c348727a8e89a2866'}
+  - {seq: 0, role: markers, filename: assets/KR6d0141_000-X.markers.yaml, hash: 'sha256:04f92c130f985bd121e0cd5f527a5428fb2cce9e3e5a442212c4edd4988306bd'}
   - {seq: 1, role: markers, filename: assets/KR6d0141_001-X.markers.yaml, hash: 'sha256:04a13efbbd30fb90666ea1eee956c048ca604b00cd50243b487a07ddf6a8bbb4'}
   - {seq: 2, role: markers, filename: assets/KR6d0141_002-X.markers.yaml, hash: 'sha256:dc3d164b4301c098f02fa48e85ff0f9756358875c93b0903342d702cb11af276'}
   - {seq: 3, role: markers, filename: assets/KR6d0141_003-X.markers.yaml, hash: 'sha256:c65d3727fdcce8158889d02dd28303408f623eb2945de496459f1cc63a8f0ed6'}
@@ -39,7 +39,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6d0141_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 923-A 重刻止觀義例隨釋序
@@ -205,4 +205,4 @@ table_of_contents:
   label: No. 923-B
   type: mulu
   level: 1
-hash: sha256:284da6e0d34917a03761d032914f37053d86fa2adc8ac59a2b92e596060ac5b3
+hash: sha256:314d13bfc45e307dd758311699766b477585ce566dfb7095e51312926751c0db
